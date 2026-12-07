@@ -2965,7 +2965,7 @@ wheels = [
 
 [[package]]
 name = "spaceship-titanic"
-version = "0.1.0"
+version = "1.0.0"
 source = { virtual = "." }
 dependencies = [
     { name = "catboost" },
